@@ -2,7 +2,7 @@
 
 ## Portal Universitas Islam Banjarmasin
 
-**Mata Kuliah:** Praktik IMK / WEB  
+**Mata Kuliah:** Interaksi Manusia dan Komputer  
 **Program Studi:** Teknik Informatika  
 **Semester:** III  
 **Nomor Proyek:** 6
