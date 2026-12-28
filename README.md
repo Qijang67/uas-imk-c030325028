@@ -29,7 +29,7 @@ Berkas dan source code halaman web dapat diakses melalui repository berikut:
 Laporan UAS Praktik IMK dalam format PDF:
 - File: Laporan_UAS_IMK_Muhammad Rifqi_C030325028.pdf
 - Lokasi: Direktori utama repository.
-- Link: Lihat Laporan PDF
+- Link: https://github.com/Qijang67/uas-imk-c030325028/blob/main/Laporan_UAS_IMK_Muhammad%20Rifqi_C030325028.pdf
 
 ## 4. Dokumentasi Praktikum
 
