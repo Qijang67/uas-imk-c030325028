@@ -47,9 +47,7 @@ Dokumentasi proyek mencakup:
 
 ## 5. Video Simulasi
 
-- **YouTube:** [LINK VIDEO YOUTUBE]
-
-Video simulasi akan disediakan dengan durasi 5–8 menit dan status Unlisted atau Public.
+- **YouTube:** https://youtu.be/ViCG51ymlzU
 
 ---
 
